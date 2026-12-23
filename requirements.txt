@@ -1,0 +1,13 @@
+# Install PyTorch first, with the CUDA build for your GPU (see README). Tested versions:
+# torch 2.5.1+cu121, torchvision 0.20.1+cu121, Python 3.12.
+ultralytics==8.4.67
+segmentation-models-pytorch==0.6.0
+albumentations==2.0.8
+faster-coco-eval==1.7.2
+pvlib==0.16.1
+opencv-python
+scipy
+numpy
+pandas
+matplotlib
+pyyaml

@@ -1,0 +1,17 @@
+# data, runs and outputs (download or create them locally)
+data/
+runs/
+output/
+figures/
+*.pt
+input/*
+!input/README.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Ultralytics caches
+*.cache

@@ -1,0 +1,38 @@
+# Site and system parameters for the energy model (rooftops/energy.py).
+# Copy this file for another site and replace the location and the 24 monthly values.
+#
+# Monthly irradiation (Wh/m2 per day, January to December): Atlas Brasileiro de Energia Solar,
+# 2nd ed. (Pereira et al., 2017, INPE-LABREN), municipal seats file, record ID 1230 (Porto Alegre).
+# https://labren.ccst.inpe.br/atlas_2017_RS.html
+# Elsewhere, NASA POWER (monthly ALLSKY_SFC_SW_DWN and ALLSKY_SFC_SW_DIFF) or PVGIS give
+# global and diffuse horizontal irradiation for any location. Both are required.
+
+name: Porto Alegre, RS, Brazil
+latitude: -30.0327
+longitude: -51.2074
+altitude_m: 10.0
+timezone: America/Sao_Paulo
+
+ghi_wh_m2_day: [6449, 5863, 4848, 3819, 2777, 2309, 2524, 3194, 3596, 4822, 6248, 6716]
+dhi_wh_m2_day: [2318, 2188, 1869, 1512, 1253, 1088, 1159, 1398, 1744, 2104, 2265, 2412]
+
+# Optional: global irradiation on a plane tilted at the latitude, facing the equator, from the
+# same source. Only used by scripts/check_irradiance.py to verify the transposition chain.
+reference_tilted_wh_m2_day: [5681, 5625, 5243, 4714, 3757, 3271, 3527, 4082, 4017, 4784, 5643, 5747]
+
+# --- System ---------------------------------------------------------------------------------
+# Module efficiency: JA Solar JAM54D40-450/LB datasheet (450 W class).
+efficiency: 0.225
+# Performance ratio: 0.75 for local distributed generation (EPE, Nota Tecnica DEA-SEE 014/2022).
+performance_ratio: 0.75
+# Tilt is not estimated from the image: it is an assumption. 16.7 degrees = 30% slope, the
+# minimum for interlocking ceramic tiles in Brazil; 10-20 degrees covers most pitched roofs.
+roof_tilt_deg: 16.7
+# Flat roofs: modules on racks at 15 degrees, facing the equator (Gagnon et al., 2016).
+flat_module_tilt_deg: 15.0
+# Module area / roof area (Gagnon et al., 2016, NREL/TP-6A20-65298, Table 1).
+packing_pitched: 0.98
+packing_flat: 0.70
+# Faces smaller than this, and faces within 67.5 degrees of the pole direction, are left out.
+min_face_area_m2: 10.0
+excluded_half_width_deg: 67.5
