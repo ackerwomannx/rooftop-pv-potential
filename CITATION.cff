@@ -1,5 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below, and the thesis it comes from."
+doi: 10.5281/zenodo.25586764
 title: "Rooftop PV potential"
 authors:
   - family-names: Ackermann

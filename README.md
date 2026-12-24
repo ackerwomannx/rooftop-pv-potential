@@ -1,5 +1,8 @@
 # Rooftop PV potential
 
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25586764.svg)](https://doi.org/10.5281/zenodo.25586764)
+[![Dataset DOI](https://img.shields.io/badge/dataset-10.5281%2Fzenodo.25573424-blue)](https://doi.org/10.5281/zenodo.25573424)
+
 Segment rooftops in aerial or satellite images, estimate the orientation of each roof, and
 compute its photovoltaic generation potential. The repository includes everything needed to
 retrain the models on imagery of your own area.
@@ -234,7 +237,11 @@ input/               put your own images here
 
 ## Citation
 
-If you use this code, please cite the thesis, and the dataset if you use it as well:
+If you use this code, please cite it and the thesis, and the dataset if you use it as well:
+
+> Ackermann, I. O. (2026). *Rooftop PV potential: rooftop instance segmentation, roof orientation
+> and photovoltaic potential from aerial or satellite images* [Computer software]. Zenodo.
+> https://doi.org/10.5281/zenodo.25586764
 
 > Ackermann, I. O. (2026). *Comparação entre redes neurais convolucionais para segmentação de
 > telhados e estimativa do potencial fotovoltaico* [Comparison of convolutional neural networks
