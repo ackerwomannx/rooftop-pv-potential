@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, and the thesis it comes from."
+title: "Rooftop PV potential"
+authors:
+  - family-names: Ackermann
+    given-names: Isabela Oliveira
+    affiliation: Universidade Federal do Rio Grande do Sul (UFRGS)
+type: software
+license: MIT
+version: 1.0.0
+date-released: 2026-12-23
+repository-code: "https://github.com/ackerwomannx/rooftop-pv-potential"
+keywords: [rooftop segmentation, instance segmentation, YOLO, U-Net, remote sensing, photovoltaic]
+references:
+  - type: dataset
+    title: "Porto Alegre Rooftop Instance Segmentation (Maxar WorldView-3)"
+    authors:
+      - family-names: Ackermann
+        given-names: Isabela Oliveira
+    doi: 10.5281/zenodo.25573424
+    publisher:
+      name: Zenodo
+  - type: thesis
+    title: "Comparação entre redes neurais convolucionais para segmentação de telhados e estimativa do potencial fotovoltaico"
+    authors:
+      - family-names: Ackermann
+        given-names: Isabela Oliveira
+    institution:
+      name: Universidade Federal do Rio Grande do Sul
+    year: 2026

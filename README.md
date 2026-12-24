@@ -18,7 +18,7 @@ This code accompanies a final course project in Engineering Physics (UFRGS, 2026
 separately:
 
 > **Porto Alegre Rooftop Instance Segmentation (Maxar WorldView-3)**,
-> [doi:10.5281/zenodo.25573425](https://doi.org/10.5281/zenodo.25573425): 149 tiles, 689
+> [doi:10.5281/zenodo.25573424](https://doi.org/10.5281/zenodo.25573424): 149 tiles, 689
 > rooftop polygons, ridge and flat-roof annotations.
 
 ## What it does
@@ -62,7 +62,7 @@ defaults of the scripts keep those settings; raise `--batch` and `--workers` if 
 
 ## Quick start with the Porto Alegre dataset
 
-Download the dataset from [Zenodo](https://doi.org/10.5281/zenodo.25573425) and unzip it into
+Download the dataset from [Zenodo](https://doi.org/10.5281/zenodo.25573424) and unzip it into
 `data/`, so that the file `data/porto-alegre-rooftops-maxar/data.yaml` exists.
 
 **Fine-tune from the public pre-trained weights** (COCO for YOLO, ImageNet for the U-Net
@@ -242,7 +242,7 @@ If you use this code, please cite the thesis, and the dataset if you use it as w
 > (Engineering Physics), Universidade Federal do Rio Grande do Sul, Porto Alegre.
 
 > Ackermann, I. O. (2026). *Porto Alegre Rooftop Instance Segmentation (Maxar WorldView-3)*
-> (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25573425
+> [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25573424
 
 ## Licence
 

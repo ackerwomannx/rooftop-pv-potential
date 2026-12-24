@@ -1,0 +1,13 @@
+{
+  "title": "Rooftop PV potential: rooftop instance segmentation, roof orientation and photovoltaic potential from aerial or satellite images",
+  "upload_type": "software",
+  "description": "Training, fine-tuning, evaluation and inference code for rooftop instance segmentation (YOLO26n-seg and U-Nets with MobileNetV2 and ResNet50 encoders), roof orientation estimation and photovoltaic potential calculation from north-up aerial or satellite images. Includes a guide to fine-tune the models on imagery of a new area. Accompanies a final course project in Engineering Physics (UFRGS, 2026).",
+  "creators": [
+    {"name": "Ackermann, Isabela Oliveira", "affiliation": "Universidade Federal do Rio Grande do Sul (UFRGS)"}
+  ],
+  "license": "MIT",
+  "keywords": ["rooftop segmentation", "instance segmentation", "YOLO", "U-Net", "remote sensing", "photovoltaic", "solar energy", "domain adaptation"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.25573424", "relation": "references", "resource_type": "dataset", "scheme": "doi"}
+  ]
+}
